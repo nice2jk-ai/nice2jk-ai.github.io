@@ -41,15 +41,15 @@ h3 { font-size: 1.35rem; }
 .research-note { border-left: 2px solid var(--cyan); padding-left: 1.5rem; }
 .game-layout { align-items: start; display: grid; gap: 3rem; grid-template-columns: 1fr minmax(18rem, 26rem); margin-left: 0; max-width: none; }
 .game-intro { padding-top: 1rem; }
-.game-panel { background: rgba(16,22,30,.9); border: 1px solid var(--line); padding: 1rem; }
-.scoreboard { color: var(--muted); display: flex; font-size: .75rem; gap: 1rem; justify-content: space-between; margin-bottom: .75rem; text-transform: uppercase; }
-.scoreboard strong { color: var(--accent); font-size: 1.1rem; }
-#game-canvas { background: #060b0a; border: 1px solid #315544; display: block; height: auto; image-rendering: pixelated; max-width: 100%; width: 100%; }
+.game-panel { background: #f3f9fc; border: 1px solid #a8c8d6; color: #173042; padding: 1rem; }
+.scoreboard { color: #527080; display: flex; font-size: .75rem; gap: 1rem; justify-content: space-between; margin-bottom: .75rem; text-transform: uppercase; }
+.scoreboard strong { color: #087f8c; font-size: 1.1rem; }
+#game-canvas { background: #f8fcff; border: 1px solid #76aabd; display: block; height: auto; image-rendering: pixelated; max-width: 100%; width: 100%; }
 .game-actions { display: grid; gap: .5rem; grid-template-columns: repeat(3, 1fr); margin-top: .75rem; }
 .game-actions .button { font-size: .78rem; padding: .45rem; }
 .direction-pad { display: grid; gap: .4rem; justify-items: center; margin-top: 1rem; }
 .direction-pad > div { display: flex; gap: .4rem; }
-.direction-pad button { background: var(--panel); border: 1px solid var(--line); border-radius: .3rem; color: var(--text); cursor: pointer; font-size: 1.2rem; height: 2.8rem; min-width: 2.8rem; touch-action: manipulation; }
+.direction-pad button { background: #e2f1f6; border: 1px solid #8db8c8; border-radius: .3rem; color: #173042; cursor: pointer; font-size: 1.2rem; height: 2.8rem; min-width: 2.8rem; touch-action: manipulation; }
 .direction-pad button:hover, .direction-pad button:focus-visible { border-color: var(--accent); color: var(--accent); }
 .site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .78rem; padding: 2rem 5vw; text-align: center; }
 @keyframes blink { 50% { opacity: 0; } }
